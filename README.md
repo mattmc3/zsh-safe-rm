@@ -49,8 +49,7 @@ antidote install mattmc3/zsh-safe-rm
 ### With oh-my-zsh
 
 ``` shell
-ZSH_CUSTOM=${ZSH_CUSTOM:-$ZSH/custom/plugins}
-git clone --recursive --depth 1 https://github.com/mattmc3/zsh-safe-rm $ZSH_CUSTOM/zsh-safe-rm
+git clone --recursive --depth 1 https://github.com/mattmc3/zsh-safe-rm ${ZSH_CUSTOM:-$ZSH/custom}/plugins/zsh-safe-rm
 # now add zsh-safe-rm to your plugins array in .zshrc
 ```
 
